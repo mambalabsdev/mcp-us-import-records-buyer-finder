@@ -214,7 +214,7 @@ server.registerTool(
       "Search US customs bill of lading records by company name for importers and overseas suppliers. Returns shipment counts and last shipment dates. Set include_profiles to add trading partners, HS codes, product descriptions, and recent shipments, up to 20 a run. The search matches company names, not products.",
     annotations: {
       title: "Find US importers and suppliers",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
