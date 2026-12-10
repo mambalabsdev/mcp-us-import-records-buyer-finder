@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-us-import-records-buyer-finder"
+        "@mambalabsdev/mcp-us-import-records-buyer-finder@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
